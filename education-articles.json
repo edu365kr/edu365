@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-11-27T21:52:08.092Z",
+  "updated": "2026-11-28T21:51:54.959Z",
   "posts": [
+    {
+      "id": "native-3b7ba64a1a38",
+      "title": "국가기관 관리자 교육 강사선정, 제안서에서 무엇을 확인할까",
+      "description": "국가기관 관리자를 위한 교육 강사를 선정할 때 교육목표, 사례의 적합성, 신고·민원 등 현장 대응 내용과 강의 운영 조건을 판단하는 기준을 설명합니다.",
+      "path": "/guides/2026-11-29-education-3b7ba64a1a38",
+      "published": "2026-11-28T21:51:54.160Z",
+      "modified": "2026-11-28T21:51:54.160Z",
+      "field": "강사선정·교육기획·강사섭외",
+      "organization": "국가기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031601343",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsId=000185&lsJoLnkSeq=1000083066&print=print",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1016810571",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033081137",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "86f9ca63eac8f416ce6631a2"
+    },
     {
       "id": "native-a1de0f8c152a",
       "title": "학교 직장 내 괴롭힘 예방교육, 업무지시와 괴롭힘은 어떻게 구분하나",
