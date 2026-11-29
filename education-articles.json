@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-11-28T21:51:54.959Z",
+  "updated": "2026-11-29T21:51:53.835Z",
   "posts": [
+    {
+      "id": "native-9d6b778a59f7",
+      "title": "지방자치단체 전 직원 성희롱·성폭력·성매매 예방교육, 무엇을 판단해야 하나",
+      "description": "지방자치단체 전 직원이 업무·회식·민원 현장에서 점검할 말과 행동, 권력관계에 따른 판단 기준, 신고와 2차 피해 예방의 실무 내용을 설명합니다.",
+      "path": "/guides/2026-11-30-harassment-prevention-9d6b778a59f7",
+      "published": "2026-11-29T21:51:53.291Z",
+      "modified": "2026-11-29T21:51:53.291Z",
+      "field": "성희롱·성폭력·성매매 예방교육",
+      "organization": "지방자치단체",
+      "sourceUrls": [
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=900493899",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1021745801",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.mogef.go.kr/io/ind/io_ind_s005d.do?bbtSn=222&mid=old919",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=704453&mid=plc504",
+          "title": "여성가족부 공식자료"
+        }
+      ],
+      "hash": "c9dd19c4a011050124bd9641"
+    },
     {
       "id": "native-3b7ba64a1a38",
       "title": "국가기관 관리자 교육 강사선정, 제안서에서 무엇을 확인할까",
