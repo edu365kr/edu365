@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-11-29T21:51:53.835Z",
+  "updated": "2026-12-04T21:52:59.617Z",
   "posts": [
+    {
+      "id": "native-1c3cb34e09f7",
+      "title": "공공기관 개인정보보호교육, 유출 의심 때 직원은 무엇을 해야 하나",
+      "description": "공공기관 전 직원이 개인정보 유출 의심 상황에서 먼저 확인할 범위와 즉시 보고할 내용, 증거 보존과 사후 조치의 판단 기준을 업무 흐름에 따라 설명합니다.",
+      "path": "/guides/2026-12-05-privacy-1c3cb34e09f7",
+      "published": "2026-12-04T21:52:58.549Z",
+      "modified": "2026-12-04T21:52:58.549Z",
+      "field": "개인정보보호교육",
+      "organization": "공공기관·공기업",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191899",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%B3%B4%ED%98%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C51%EC%A1%B0%EC%9D%982",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=011468",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EC%98%81%EB%AC%B8%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%B3%B4%ED%98%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "9f25ddeb071391c4e7e293e0"
+    },
     {
       "id": "native-9d6b778a59f7",
       "title": "지방자치단체 전 직원 성희롱·성폭력·성매매 예방교육, 무엇을 판단해야 하나",
