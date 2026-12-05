@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-04T21:52:59.617Z",
+  "updated": "2026-12-05T21:51:56.674Z",
   "posts": [
+    {
+      "id": "native-6e57805488ab",
+      "title": "기업 관리자 교육 강사선정, 제안서에서 강의안을 어떻게 판단할까",
+      "description": "기업 관리자가 교육 강사 제안서를 검토할 때 법정교육 충족 여부와 관리자 실무 적용성을 구분해 확인하는 방법, 강의안·사례·평가 설계 기준을 설명합니다.",
+      "path": "/guides/2026-12-06-education-6e57805488ab",
+      "published": "2026-12-05T21:51:56.081Z",
+      "modified": "2026-12-05T21:51:56.081Z",
+      "field": "강사선정·교육기획·강사섭외",
+      "organization": "기업·사업장",
+      "sourceUrls": [
+        {
+          "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20260701008",
+          "title": "고용노동부 공식자료"
+        },
+        {
+          "url": "https://www.moel.go.kr/faq/faqView.do?seqRepeat=531",
+          "title": "고용노동부 공식자료"
+        },
+        {
+          "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20250100004",
+          "title": "고용노동부 공식자료"
+        },
+        {
+          "url": "https://moel.go.kr/policy/policydata/view.do?bbs_seq=20260500588",
+          "title": "고용노동부 공식자료"
+        }
+      ],
+      "hash": "78c043e1389b07c7d7c45080"
+    },
     {
       "id": "native-1c3cb34e09f7",
       "title": "공공기관 개인정보보호교육, 유출 의심 때 직원은 무엇을 해야 하나",
