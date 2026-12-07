@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-06T21:51:59.370Z",
+  "updated": "2026-12-07T21:52:42.504Z",
   "posts": [
+    {
+      "id": "native-7b62b3cb586f",
+      "title": "기타 조직 관리자 청렴·부패방지교육, 이해충돌은 어떻게 판단하나",
+      "description": "관리자가 업무상 관계와 사적 이해관계를 구분하고 금품·편의·외부활동·후원금 관련 상황을 규정에 따라 판단하는 교육내용을 설명합니다.",
+      "path": "/guides/2026-12-08-integrity-7b62b3cb586f",
+      "published": "2026-12-07T21:52:41.671Z",
+      "modified": "2026-12-07T21:52:41.671Z",
+      "field": "청렴·부패방지교육",
+      "organization": "",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035092823",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030971497",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1015510215",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsId=014082",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "157e37a5d857bdf6eb598dae"
+    },
     {
       "id": "native-f77d6e0391d8",
       "title": "대학교 관리자 성희롱·성폭력·성매매 예방교육, 사건 대응은 어떻게 배워야 하나",
