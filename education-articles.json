@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-07T21:52:42.504Z",
+  "updated": "2026-12-08T21:52:22.768Z",
   "posts": [
+    {
+      "id": "native-87160b48e7e4",
+      "title": "대학교 전 직원 자살예방·생명존중교육, 위기 신호에 어떻게 대응하나",
+      "description": "대학교 직원이 자살 위험 신호를 알아차리고 직접 확인할 범위, 긴급상황 신고와 기관 연계 절차, 개인정보 보호와 사후 기록 기준을 구분해 설명합니다.",
+      "path": "/guides/2026-12-09-suicide-prevention-87160b48e7e4",
+      "published": "2026-12-08T21:52:21.941Z",
+      "modified": "2026-12-08T21:52:21.941Z",
+      "field": "자살예방·생명존중교육",
+      "organization": "대학교·교육기관",
+      "sourceUrls": [
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1024487573",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279695",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20240712&lsiSeq=252497",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EB%B0%8F%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%EC%A1%B0%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "20ac61672dedc634b850043b"
+    },
     {
       "id": "native-7b62b3cb586f",
       "title": "기타 조직 관리자 청렴·부패방지교육, 이해충돌은 어떻게 판단하나",
