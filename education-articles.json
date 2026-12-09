@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-08T21:52:22.768Z",
+  "updated": "2026-12-09T21:52:10.782Z",
   "posts": [
+    {
+      "id": "native-1f1aeac4c8ec",
+      "title": "공공기관 장애인식개선교육, 지원 요청은 어떻게 처리하나",
+      "description": "공공기관 전 직원이 장애인식개선교육에서 배워야 할 편견과 차별의 기준, 정당한 편의 제공 요청을 접수·검토·기록하는 실무 절차를 설명합니다.",
+      "path": "/guides/2026-12-10-disability-awareness-1f1aeac4c8ec",
+      "published": "2026-12-09T21:52:10.127Z",
+      "modified": "2026-12-09T21:52:10.127Z",
+      "field": "장애인식개선교육",
+      "organization": "공공기관·공기업",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031065447",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030123769",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811685",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030451933",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "b2a742c34a79574f7b33a725"
+    },
     {
       "id": "native-87160b48e7e4",
       "title": "대학교 전 직원 자살예방·생명존중교육, 위기 신호에 어떻게 대응하나",
