@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-09T21:52:10.782Z",
+  "updated": "2026-12-10T21:52:16.130Z",
   "posts": [
+    {
+      "id": "native-061a6c4c180d",
+      "title": "협회·단체 관리자 인권교육, 신고 접수 후 무엇부터 판단하나",
+      "description": "협회·단체 관리자가 인권침해 신고를 받은 뒤 긴급성, 비밀보호, 분리조치, 사실확인, 재발방지를 어떤 순서와 기준으로 판단해야 하는지 설명합니다.",
+      "path": "/guides/2026-12-11-human-rights-061a6c4c180d",
+      "published": "2026-12-10T21:52:15.388Z",
+      "modified": "2026-12-10T21:52:15.388Z",
+      "field": "인권교육",
+      "organization": "협회·단체",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C24%EC%A1%B0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035361829",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20261008&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=285279&mokChaChk=N#page=24",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/DRF/lawService.do?ID=001872&OC=nodongok&mobileYn=Y&target=law&type=HTML",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "ac5498726fe16cb5fcf41de0"
+    },
     {
       "id": "native-1f1aeac4c8ec",
       "title": "공공기관 장애인식개선교육, 지원 요청은 어떻게 처리하나",
