@@ -126,6 +126,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(max-width:700px){.guides{padding-top:120px}.guide-grid{grid-template-columns:1fr}.guide-card{padding:22px 20px}.guide-card h3{font-size:19px}.guide-intro p{font-size:16.5px}.guides .section-head{margin-bottom:28px}.guide-intro .button{width:100%}}
 
 /* 저서 구매 버튼 (#books) — 교보문고·예스24 실제 판매 페이지 연결 */
+.book-grid .card-label{margin:0 0 6px;color:var(--blue);font-size:14px;font-weight:800;letter-spacing:.06em}
 .book-grid .buy-links{grid-column:1/-1;display:flex;justify-content:flex-start;gap:8px;margin-top:2px;padding-top:16px;border-top:1px solid var(--line)}
 .buy-btn{flex:0 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 16px;border:1px solid var(--navy);border-radius:4px;background:#fff;color:var(--navy);font-size:14px;font-weight:800;line-height:1.2;letter-spacing:-.01em;transition:.18s}
 .buy-btn i{font-style:normal;font-size:12px;line-height:1;color:var(--orange);transition:.18s}
