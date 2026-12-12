@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-10T21:52:16.130Z",
+  "updated": "2026-12-12T23:43:28.296Z",
   "posts": [
+    {
+      "id": "native-bbc351daa805",
+      "title": "학교 관리자 강사선정, 교직원 예방교육 강의안은 어떻게 평가하나",
+      "description": "학교 관리자가 예방교육 강사를 선정할 때 확인할 강의안의 구성, 학생·교직원 관계를 반영한 내용, 강사의 대응 역량과 계약 전 점검 기준을 설명합니다.",
+      "path": "/guides/2026-12-13-education-bbc351daa805",
+      "published": "2026-12-12T23:43:27.430Z",
+      "modified": "2026-12-12T23:43:27.430Z",
+      "field": "강사선정·교육기획·강사섭외",
+      "organization": "학교·교직원",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1016810571",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=281235&urlMode=lsInfoP",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=704453&mid=plc504",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1021745801",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "cf1125f3882193a7190577bc"
+    },
     {
       "id": "native-061a6c4c180d",
       "title": "협회·단체 관리자 인권교육, 신고 접수 후 무엇부터 판단하나",
