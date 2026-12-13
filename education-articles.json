@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-12T23:43:28.296Z",
+  "updated": "2026-12-13T21:52:32.600Z",
   "posts": [
+    {
+      "id": "native-238466344ed0",
+      "title": "국가기관 관리자 성희롱·성폭력 예방교육, 신고 전후 역할은",
+      "description": "국가기관 관리자가 성희롱·성폭력·성매매 예방교육에서 익혀야 할 신고 접수 전후의 판단 기준과 피해자 보호, 비밀관리, 기관 절차 연계 방법을 설명합니다.",
+      "path": "/guides/2026-12-14-harassment-prevention-238466344ed0",
+      "published": "2026-12-13T21:52:31.657Z",
+      "modified": "2026-12-13T21:52:31.657Z",
+      "field": "성희롱·성폭력·성매매 예방교육",
+      "organization": "국가기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=704453&mid=plc504",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1016810571",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000901015",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=281235&urlMode=lsInfoP",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "401a5d22eb16592db9bc497a"
+    },
     {
       "id": "native-bbc351daa805",
       "title": "학교 관리자 강사선정, 교직원 예방교육 강의안은 어떻게 평가하나",
