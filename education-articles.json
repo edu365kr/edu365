@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-13T21:52:32.600Z",
+  "updated": "2026-12-14T21:52:08.368Z",
   "posts": [
+    {
+      "id": "native-e5fbce280180",
+      "title": "기업 관리자 청렴·부패방지교육, 협력사 접촉은 어떻게 관리하나",
+      "description": "기업 관리자가 협력사와의 식사·선물·업무편의를 어디까지 허용할지 판단하는 기준과 기록·보고·신고 절차를 실무 중심으로 설명합니다.",
+      "path": "/guides/2026-12-15-integrity-e5fbce280180",
+      "published": "2026-12-14T21:52:07.655Z",
+      "modified": "2026-12-14T21:52:07.655Z",
+      "field": "청렴·부패방지교육",
+      "organization": "기업·사업장",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030971517",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1015510215",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030971497",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026830487",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "a3add8e0709b0d820c9eaa62"
+    },
     {
       "id": "native-238466344ed0",
       "title": "국가기관 관리자 성희롱·성폭력 예방교육, 신고 전후 역할은",
