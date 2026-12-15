@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-14T21:52:08.368Z",
+  "updated": "2026-12-15T21:52:54.469Z",
   "posts": [
+    {
+      "id": "native-b2c786d712e1",
+      "title": "사회복지기관 관리자 자살예방·생명존중교육, 위기 신호 대응은 어떻게 판단하나",
+      "description": "관리자가 이용자와 종사자의 자살 위험 신호를 관찰하고, 긴급성 판단부터 동행·보고·전문기관 연계·기록까지 실무적으로 대응하는 기준을 설명합니다.",
+      "path": "/guides/2026-12-16-suicide-prevention-b2c786d712e1",
+      "published": "2026-12-15T21:52:53.777Z",
+      "modified": "2026-12-15T21:52:53.777Z",
+      "field": "자살예방·생명존중교육",
+      "organization": "사회복지기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%20%EB%B0%8F%20%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%20%EC%A1%B0%EC%84%B1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%20%EB%B0%8F%20%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%20%EC%A1%B0%EC%84%B1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C3%EC%A1%B0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031380487",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=011365",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "5dd264660362363d65dc09ad"
+    },
     {
       "id": "native-e5fbce280180",
       "title": "기업 관리자 청렴·부패방지교육, 협력사 접촉은 어떻게 관리하나",
