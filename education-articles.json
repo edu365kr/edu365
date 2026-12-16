@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-15T21:52:54.469Z",
+  "updated": "2026-12-16T21:51:58.566Z",
   "posts": [
+    {
+      "id": "native-ad52b2417aa0",
+      "title": "기타 조직 관리자 장애인식개선교육, 합리적 배려는 어떻게 판단하나",
+      "description": "관리자가 장애 구성원의 지원 요청을 편의 제공, 업무조정, 안전대응으로 나누어 판단하는 기준과 의사소통·개인정보 보호·내부 절차를 교육내용 중심으로 설명합니다.",
+      "path": "/guides/2026-12-17-disability-awareness-ad52b2417aa0",
+      "published": "2026-12-16T21:51:57.919Z",
+      "modified": "2026-12-16T21:51:57.919Z",
+      "field": "장애인식개선교육",
+      "organization": "",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1026964357",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026964351",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000252780&chrClsCd=010201",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000252780",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "902e929f375ae83b35f9abde"
+    },
     {
       "id": "native-b2c786d712e1",
       "title": "사회복지기관 관리자 자살예방·생명존중교육, 위기 신호 대응은 어떻게 판단하나",
