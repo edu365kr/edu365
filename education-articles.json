@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-16T21:51:58.566Z",
+  "updated": "2026-12-17T21:52:20.508Z",
   "posts": [
+    {
+      "id": "native-be9950588739",
+      "title": "공공기관 관리자 인권교육, 업무절차의 차별 위험은 어떻게 점검하나",
+      "description": "공공기관 관리자가 민원·서비스·인사 절차에서 차별 위험을 발견하고, 합리적 배려와 직원 보호를 함께 반영하는 실무 판단 기준을 설명합니다.",
+      "path": "/guides/2026-12-18-human-rights-be9950588739",
+      "published": "2026-12-17T21:52:19.726Z",
+      "modified": "2026-12-17T21:52:19.726Z",
+      "field": "인권교육",
+      "organization": "공공기관·공기업",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030492529",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811685",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031887083",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026830463",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "e61b47ecaffaf99809f9d2da"
+    },
     {
       "id": "native-ad52b2417aa0",
       "title": "기타 조직 관리자 장애인식개선교육, 합리적 배려는 어떻게 판단하나",
