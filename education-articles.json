@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-17T21:52:20.508Z",
+  "updated": "2026-12-18T21:52:34.063Z",
   "posts": [
+    {
+      "id": "native-58770305c92b",
+      "title": "학교 전 직원 적극행정교육, 현장 판단과 기록은 어떻게 익히나",
+      "description": "학교 업무에서 적극행정이 적용되는 상황과 주의할 한계를 설명합니다. 민원·학생지원·계약 업무의 판단 기준, 협의와 기록 방법, 책임 회피와의 구분을 다룹니다.",
+      "path": "/guides/2026-12-19-active-administration-58770305c92b",
+      "published": "2026-12-18T21:52:33.429Z",
+      "modified": "2026-12-18T21:52:33.429Z",
+      "field": "적극행정교육",
+      "organization": "학교·교직원",
+      "sourceUrls": [
+        {
+          "url": "https://www.mpm.go.kr/proactivePublicService/govdatacenter/definition_excellent/immunity/",
+          "title": "인사혁신처 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000278602",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.mpm.go.kr/proactivePublicService/govdatacenter/definition_excellent/immunity/?boardId=bbs_0000000000000210&cntId=16&mode=view&pageIdx=2",
+          "title": "인사혁신처 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%AF%BC%EA%B6%8C%EC%9D%B5%EC%9C%84%EC%9B%90%ED%9A%8C%20%EC%A0%81%EA%B7%B9%ED%96%89%EC%A0%95%20%EB%A9%B4%EC%B1%85%EC%A0%9C%EB%8F%84%20%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "12d3adc276a44b2289daea36"
+    },
     {
       "id": "native-be9950588739",
       "title": "공공기관 관리자 인권교육, 업무절차의 차별 위험은 어떻게 점검하나",
