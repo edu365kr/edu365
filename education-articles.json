@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-19T21:52:06.415Z",
+  "updated": "2026-12-23T07:11:59.633Z",
   "posts": [
+    {
+      "id": "native-a19286c6fa46",
+      "title": "국가기관 관리자 자살예방·생명존중교육, 위기 신호에 어디까지 개입하나",
+      "description": "관리자가 자살 위험 신호를 알아차린 뒤 확인할 말과 피해야 할 대응, 전문기관 연계와 보고 기준을 교육에서 어떻게 다뤄야 하는지 설명합니다.",
+      "path": "/guides/2026-12-23-suicide-prevention-a19286c6fa46",
+      "published": "2026-12-23T07:11:58.672Z",
+      "modified": "2026-12-23T07:11:58.672Z",
+      "field": "자살예방·생명존중교육",
+      "organization": "국가기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%20%EB%B0%8F%20%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%20%EC%A1%B0%EC%84%B1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EB%B0%8F%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%EC%A1%B0%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C12%EC%A1%B0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?chrClsCd=010202&lsId=011365&lsiSeq=281939&urlMode=lsInfoP",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000200000&languageType=KO&lsNm=%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9+%EB%B0%8F+%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94+%EC%A1%B0%EC%84%B1%EC%9D%84+%EC%9C%84%ED%95%9C+%EB%B2%95%EB%A5%A0&paras=1",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "dbf13b3084bd40d3033ceca3"
+    },
     {
       "id": "native-32bf891a6583",
       "title": "지방자치단체 관리자 교육 강사섭외, 제안서의 강의내용은 어떻게 판단하나",
