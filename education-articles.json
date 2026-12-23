@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-23T07:11:59.633Z",
+  "updated": "2026-12-23T21:52:22.872Z",
   "posts": [
+    {
+      "id": "native-ce416da430c2",
+      "title": "기업 관리자 장애인식개선교육, 배려 요청은 어떻게 판단하나",
+      "description": "기업 관리자가 장애인식개선교육에서 익혀야 할 차별 판단, 의사소통, 합리적 배려 요청과 기록·보고 기준을 실제 업무 장면 중심으로 설명합니다.",
+      "path": "/guides/2026-12-24-disability-awareness-ce416da430c2",
+      "published": "2026-12-23T21:52:22.071Z",
+      "modified": "2026-12-23T21:52:22.071Z",
+      "field": "장애인식개선교육",
+      "organization": "기업·사업장",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811685",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811931",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033122839",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000090520",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "16bd389dee576e2b79e79778"
+    },
     {
       "id": "native-a19286c6fa46",
       "title": "국가기관 관리자 자살예방·생명존중교육, 위기 신호에 어디까지 개입하나",
