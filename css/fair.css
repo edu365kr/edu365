@@ -1,0 +1,227 @@
+/* ── edu365 공정센터 (2026-12-23) ──
+   ① 사건조사·고충심의 센터 / ② 행위자 인식개선교육 센터
+   색·글꼴·버튼은 css/style.css 의 토큰을 그대로 씁니다. */
+
+/* ── 공정센터 히어로 ── */
+.page-hero.fair-hero h1 em{color:#ffb37d;font-style:normal}
+.page-hero .sibling-link{margin:22px 0 0;color:#b9cfe1;font-size:14.5px;font-weight:700}
+.page-hero .sibling-link a{color:#ffd0ae;text-decoration:underline;text-underline-offset:3px}
+.page-hero .sibling-link a:hover{color:#fff}
+
+/* ── 두 축 선택 카드 (메인 스트립·공정센터 허브 공용) ── */
+.axis-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.axis-card{position:relative;display:flex;flex-direction:column;padding:34px 32px 30px;background:#fff;border:1px solid var(--line);border-top:6px solid var(--navy);box-shadow:0 16px 36px rgba(8,39,70,.08)}
+.axis-card.is-education{border-top-color:var(--orange)}
+.axis-no{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--orange);font-size:14px;font-weight:900;letter-spacing:.1em}
+.axis-card h3{margin:0 0 12px;color:var(--navy);font-size:clamp(23px,2.4vw,30px);letter-spacing:-.03em;line-height:1.3}
+.axis-card>p{margin:0 0 18px;color:#33475b;font-size:16px;line-height:1.75}
+.axis-card ul{display:grid;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.axis-card li{position:relative;padding-left:18px;color:var(--muted);font-size:15px;font-weight:650;line-height:1.6}
+.axis-card li:before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;background:var(--orange)}
+.axis-card .button{margin-top:auto;align-self:flex-start;min-height:48px;padding:0 20px;font-size:15.5px}
+.axis-link{display:inline-block;margin-top:auto;padding-top:14px;color:var(--blue);font-size:16px;font-weight:850;text-decoration:underline;text-underline-offset:4px}
+.axis-link:hover{color:#c44f08}
+
+.axis-pick{padding:78px 0 82px;background:var(--pale);border-bottom:1px solid var(--line)}
+.axis-pick .section-head{margin-bottom:36px}
+.axis-pick .section-head>p{max-width:480px}
+
+/* 메인 페이지 공정센터 스트립 */
+.fair-center-strip{background:var(--pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fair-center-strip .section-head{margin-bottom:34px}
+.fair-center-strip .section-head>p b{color:var(--navy)}
+.accent-card .program-center-link+.program-center-link{margin-left:14px}
+@media(max-width:700px){.accent-card .program-center-link+.program-center-link{margin-left:0}}
+
+/* ── 섹션 배경 ── */
+.fair-pale{background:var(--pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ── 축 배너 ── */
+.axis-banner{padding:56px 0 0;background:#fff}
+.axis-banner-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;padding:26px 30px;background:var(--navy);color:#fff;border-left:8px solid var(--orange)}
+.axis-banner .no{margin:0 0 4px;color:#ffad73;font-size:13.5px;font-weight:900;letter-spacing:.12em}
+.axis-banner h2{margin:0;color:#fff;font-size:clamp(24px,2.8vw,34px)}
+.axis-banner p{margin:6px 0 0;color:#c9d7e4;font-size:15px}
+.axis-banner-actions{display:flex;flex-wrap:wrap;gap:10px}
+.axis-banner-actions a,.axis-banner-actions button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.axis-banner-actions a:hover,.axis-banner-actions button:hover{border-color:#ffad73;color:#ffd0ae}
+
+/* ── 카드 그리드 ── */
+.fair-grid{display:grid;gap:18px}
+.fair-grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.fair-grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.fair-grid.cols-4{grid-template-columns:repeat(4,1fr)}
+.fair-card{display:flex;flex-direction:column;padding:28px 26px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);box-shadow:0 8px 22px rgba(8,39,70,.05);transition:.2s}
+.fair-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.fair-card .num{color:var(--orange);font-size:14px;font-weight:900;letter-spacing:.06em}
+.fair-card h3{margin:12px 0 10px;color:var(--ink);font-size:21px;letter-spacing:-.03em;line-height:1.35}
+.fair-card p{margin:0 0 16px;color:var(--muted);font-size:15.5px;line-height:1.7}
+.fair-card .tag{display:block;margin-top:auto;padding:9px 10px;border-left:3px solid var(--orange);background:var(--pale);color:var(--navy);font-size:12.5px;font-weight:800;line-height:1.45}
+.fair-card p+p{margin-top:8px}
+
+/* ── 체크 목록 ── */
+.fair-checks{display:grid;gap:12px;max-width:880px;margin:0 auto;padding:0;list-style:none}
+.fair-checks li{position:relative;padding:16px 20px 16px 52px;background:var(--pale);border-left:4px solid var(--navy);color:#22313f;font-size:16.5px;font-weight:600;line-height:1.65}
+.fair-checks li:before{content:"✔";position:absolute;left:18px;top:15px;color:var(--orange);font-weight:900}
+
+/* ── 단계 목록 ── */
+.fair-steps{max-width:880px;margin:0 auto;padding:0;list-style:none;border:1px solid var(--line);background:var(--pale)}
+.fair-steps li{display:flex;gap:18px;align-items:flex-start;padding:20px 24px;border-bottom:1px solid var(--line)}
+.fair-steps li:last-child{border-bottom:0;background:#fff;border-left:5px solid var(--orange)}
+.fair-steps .step-no{flex:0 0 auto;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:900}
+.fair-steps li:last-child .step-no{background:var(--orange)}
+.fair-steps h4{margin:4px 0 0;color:var(--ink);font-size:18px;line-height:1.5}
+.fair-steps li:last-child h4{color:#a8470f}
+.fair-h3{max-width:880px;margin:52px auto 22px;text-align:center;color:var(--navy);font-size:clamp(22px,2.4vw,28px)}
+
+/* ── 안내 박스 ── */
+.fair-note{max-width:880px;margin:26px auto 0;padding:18px 22px;background:var(--pale);border-left:4px solid var(--orange);color:#33475b;font-size:15px;line-height:1.75}
+.fair-pale .fair-note{background:#fff}
+.fair-note b{color:var(--navy)}
+
+/* ── FAQ ── */
+.fair-faq{display:grid;gap:12px;max-width:880px;margin:0 auto}
+.fair-faq details{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fair-faq summary{position:relative;display:block;padding:20px 58px 20px 24px;color:var(--navy);font-size:17px;font-weight:800;cursor:pointer;list-style:none}
+.fair-faq summary::-webkit-details-marker{display:none}
+.fair-faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);color:var(--orange);font-size:24px;font-weight:900;line-height:1}
+.fair-faq details[open] summary::after{content:"−"}
+.fair-faq .faq-a{margin:0;padding:16px 24px 22px;border-top:1px solid var(--line);color:#33475b;font-size:15.5px;line-height:1.8}
+
+/* ── 20시간 요약 지표 ── */
+.time-facts{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 36px;background:var(--deep);color:#fff}
+.time-facts div{padding:24px 18px;text-align:center;border-right:1px solid rgba(255,255,255,.16)}
+.time-facts div:last-child{border-right:0}
+.time-facts b{display:block;margin-bottom:6px;color:#ffad73;font-size:13.5px;font-weight:800;letter-spacing:.06em}
+.time-facts span{display:block;font-size:clamp(19px,2vw,24px);font-weight:850;line-height:1.3}
+.time-facts small{display:block;margin-top:4px;color:#c9d7e4;font-size:13px}
+
+/* ── 회기 카드 ── */
+.session-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.session{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:24px 28px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);box-shadow:0 8px 20px rgba(8,39,70,.04)}
+.session.is-final{border-left-color:var(--orange)}
+.session-meta b{display:block;color:var(--navy);font-size:22px;letter-spacing:-.02em}
+.session-meta .mode{display:inline-block;margin-top:8px;padding:5px 11px;border-radius:30px;background:var(--pale);border:1px solid var(--line);color:var(--navy);font-size:12.5px;font-weight:800;white-space:nowrap}
+.session-meta .mode.online{background:#eef5fb;border-color:#cfe0ef;color:var(--blue)}
+.session h3{margin:0 0 8px;color:var(--ink);font-size:20px;letter-spacing:-.03em;line-height:1.4}
+.session p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.75}
+
+/* ── 근거 법령 ── */
+.law-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;padding:0;list-style:none}
+.law-item{padding:24px 26px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy)}
+.law-item .law-tag{display:inline-block;margin-bottom:10px;padding:4px 11px;background:var(--pale);border:1px solid var(--line);border-radius:30px;color:var(--navy);font-size:12px;font-weight:850}
+.law-item h3{margin:0 0 8px;color:var(--navy);font-size:18px;line-height:1.4}
+.law-item p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+
+/* ── 표준 서류 목록 ── */
+.doc-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.doc-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;background:#fff;border:1px solid var(--line)}
+.doc-list li:last-child{grid-column:1/-1}
+.doc-list .ck{flex:0 0 auto;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;font-size:12.5px;font-weight:900}
+.doc-list b{display:block;color:var(--navy);font-size:17px;letter-spacing:-.02em}
+.doc-list span{display:block;margin-top:3px;color:var(--muted);font-size:14.5px;line-height:1.65}
+
+/* ── 강사 이력 ── */
+.instructor-panel{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch}
+.instructor-card{padding:32px 32px;background:var(--deep);color:#fff;border-top:5px solid var(--orange)}
+.instructor-card .role{color:#ffad73;font-size:14px;font-weight:800;letter-spacing:.06em}
+.instructor-card h3{margin:8px 0 18px;color:#fff;font-size:28px}
+.instructor-card ul{display:grid;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.instructor-card li{position:relative;padding-left:18px;color:#e6eef5;font-size:15.5px;line-height:1.6}
+.instructor-card li:before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;background:var(--orange)}
+.instructor-card a{color:#ffd0ae;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.instructor-note{padding:32px 32px;background:var(--pale);border:1px solid var(--line);border-top:4px solid var(--navy)}
+.instructor-note h3{margin:0 0 14px;color:var(--navy);font-size:22px}
+.instructor-note p{margin:0 0 14px;color:#33475b;font-size:16px;line-height:1.8}
+.instructor-note p:last-child{margin-bottom:0}
+
+/* ── 원칙 목록 ── */
+.principle-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0;padding:0;list-style:none}
+.principle-list li{padding:24px 26px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy)}
+.principle-list b{display:block;margin-bottom:8px;color:var(--navy);font-size:19px}
+.principle-list p{margin:0;color:var(--muted);font-size:15px;line-height:1.75}
+
+/* ── 허브: 행위자 인식개선교육 요약 ── */
+.edu-teaser-card{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;padding:36px 36px 32px;background:var(--pale);border:1px solid var(--line);border-top:6px solid var(--orange);box-shadow:var(--shadow)}
+.edu-teaser-card .label{color:#b95a12}
+.edu-teaser-card h2{margin:0 0 16px;font-size:clamp(26px,3vw,38px);color:var(--navy)}
+.edu-teaser-card p{margin:0 0 16px;color:#33475b;font-size:16.5px;line-height:1.8}
+.edu-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.edu-chips li{padding:8px 13px;background:#fff;border:1px solid var(--line);border-radius:30px;color:var(--navy);font-size:13.5px;font-weight:800}
+.edu-side{padding:24px 24px;background:#fff;border-left:4px solid var(--orange);display:flex;flex-direction:column}
+.edu-side dl{margin:0 0 18px;display:grid;gap:10px}
+.edu-side dt{color:var(--blue);font-size:13px;font-weight:850;letter-spacing:.04em}
+.edu-side dd{margin:0;color:var(--ink);font-size:16px;font-weight:700;line-height:1.5}
+.edu-side .button{align-self:flex-start;margin-top:auto}
+
+/* ── 문의 버튼 ── */
+.contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:640px;margin:0 auto}
+.contact-btns a{display:block;padding:20px 22px;text-align:center;text-decoration:none;border-radius:10px;transition:.2s}
+.contact-btns .tel{background:var(--navy);color:#fff}
+.contact-btns .tel:hover{background:#0d2b4d}
+.contact-btns .mail{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+.contact-btns .mail:hover{background:var(--pale)}
+.contact-btns span{display:block;margin-bottom:4px;font-size:13px;font-weight:700;opacity:.8}
+.contact-btns b{font-size:20px;letter-spacing:-.01em}
+.contact-head{max-width:760px;margin:0 auto 30px;text-align:center}
+.contact-head h2{margin-bottom:12px}
+.contact-head p{margin:0;color:var(--muted);font-size:17px}
+.contact-foot{margin:24px 0 0;text-align:center;color:var(--muted);font-size:15px}
+.contact-foot a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* ── 조사보고서 샘플 모달 ── */
+.fair-modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,20,35,.6)}
+.fair-modal[hidden]{display:none}
+.fair-modal-box{width:min(680px,100%);max-height:90vh;overflow-y:auto;background:#fff;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.fair-modal-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 24px;border-bottom:1px solid var(--line)}
+.fair-modal-title{display:flex;align-items:center;gap:10px}
+.fair-modal-title img{height:26px;width:auto}
+.fair-modal-title h3{margin:0;color:var(--ink);font-size:19px;letter-spacing:-.02em}
+.fair-modal-head button{border:0;background:none;color:#7b8a99;font-size:30px;line-height:1;cursor:pointer}
+.fair-modal-head button:hover{color:var(--navy)}
+.fair-modal-body{display:grid;gap:14px;padding:22px 24px;color:#33475b;font-size:14.5px;line-height:1.75}
+.report-block{padding:16px 18px;border:1px solid var(--line);border-radius:10px}
+.report-block h4{margin:0 0 6px;font-size:15.5px}
+.report-block p{margin:0}
+.report-block.blue{background:#eef5fb;border-color:#cfe0ef}
+.report-block.blue h4{color:var(--navy)}
+.report-block.gray{background:var(--pale)}
+.report-block.orange{background:#fff4ea;border-color:#f6d3b5}
+.report-block.orange h4{color:#a8470f}
+.fair-modal-foot{display:flex;justify-content:flex-end;padding:0 24px 22px}
+.fair-modal-foot .button{min-height:44px;padding:0 22px}
+
+/* ── 반응형 ── */
+@media(max-width:1000px){
+  .fair-grid.cols-4{grid-template-columns:repeat(2,1fr)}
+  .edu-teaser-card{grid-template-columns:1fr;gap:24px}
+  .instructor-panel{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .axis-grid{grid-template-columns:1fr}
+  .fair-grid.cols-3{grid-template-columns:1fr}
+  .time-facts{grid-template-columns:repeat(2,1fr)}
+  .time-facts div:nth-child(2){border-right:0}
+  .time-facts div:nth-child(1),.time-facts div:nth-child(2){border-bottom:1px solid rgba(255,255,255,.16)}
+  .law-list{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .axis-pick{padding:58px 0 62px}
+  .axis-card{padding:28px 22px 24px}
+  .fair-grid.cols-2,.fair-grid.cols-4,.principle-list,.doc-list,.contact-btns{grid-template-columns:1fr}
+  .doc-list li:last-child{grid-column:auto}
+  .fair-card{padding:24px 20px}
+  .session{grid-template-columns:1fr;gap:10px;padding:20px 18px}
+  .session-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .session-meta .mode{margin-top:0}
+  .fair-steps li{padding:16px 16px}
+  .fair-faq summary{padding:17px 48px 17px 18px;font-size:15.5px}
+  .fair-faq summary::after{right:16px}
+  .fair-faq .faq-a{padding:14px 18px 18px;font-size:15px}
+  .edu-teaser-card{padding:24px 20px}
+  .instructor-card,.instructor-note{padding:26px 22px}
+  .axis-banner-inner{padding:22px 20px}
+  .time-facts div{padding:18px 12px}
+  .fair-checks li{padding:14px 16px 14px 44px;font-size:15.5px}
+  .fair-checks li:before{left:14px}
+}
