@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-23T21:52:22.872Z",
+  "updated": "2026-12-24T21:52:03.691Z",
   "posts": [
+    {
+      "id": "native-cdb71d4f951f",
+      "title": "기타 조직 관리자 인권교육, 문화사업의 참여 기준은 어떻게 세우나",
+      "description": "관리자가 공연·전시·공모·대관·민원 업무에서 인권 침해 가능성을 판단하는 기준을 설명합니다. 참여 기회, 접근성, 설명 책임, 개인정보 보호를 실제 업무 절차와 연결해 살펴봅니다.",
+      "path": "/guides/2026-12-25-human-rights-cdb71d4f951f",
+      "published": "2026-12-24T21:52:03.100Z",
+      "modified": "2026-12-24T21:52:03.100Z",
+      "field": "인권교육",
+      "organization": "",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=010420",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=80663",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811931",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0024&lsiSeq=279699&urlMode=lsScJoRltInfoR",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "210271a5ac8a6766ed5abce8"
+    },
     {
       "id": "native-ce416da430c2",
       "title": "기업 관리자 장애인식개선교육, 배려 요청은 어떻게 판단하나",
