@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-27T00:50:27.009Z",
+  "updated": "2026-12-27T21:52:17.957Z",
   "posts": [
+    {
+      "id": "native-b7a8c1b4523e",
+      "title": "협회·단체 관리자 성희롱·성폭력·성매매 예방교육, 행사 뒤 판단 기준은",
+      "description": "협회·단체 관리자가 회식·워크숍·후원행사에서 발생할 수 있는 성희롱·성폭력·성매매 위험을 구분하고, 신고·상담 이후 지켜야 할 대응 절차와 기록 기준을 설명합니다.",
+      "path": "/guides/2026-12-28-harassment-prevention-b7a8c1b4523e",
+      "published": "2026-12-27T21:52:17.356Z",
+      "modified": "2026-12-27T21:52:17.356Z",
+      "field": "성희롱·성폭력·성매매 예방교육",
+      "organization": "협회·단체",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029335991",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1021745801",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=000130",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%82%A8%EB%85%80%EA%B3%A0%EC%9A%A9%ED%8F%89%EB%93%B1%EA%B3%BC%20%EC%9D%BC%C2%B7%EA%B0%80%EC%A0%95%20%EC%96%91%EB%A6%BD%20%EC%A7%80%EC%9B%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C19%EC%A1%B0%EC%9D%984",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "6f9e024c4980eed932fd0246"
+    },
     {
       "id": "native-e6605e18f403",
       "title": "대학교 관리자 교육기획, 예방교육 강사섭외 기준은 무엇인가",
