@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-24T21:52:03.691Z",
+  "updated": "2026-12-27T00:50:27.009Z",
   "posts": [
+    {
+      "id": "native-e6605e18f403",
+      "title": "대학교 관리자 교육기획, 예방교육 강사섭외 기준은 무엇인가",
+      "description": "대학교 관리자가 예방교육 강사섭외 과정에서 확인할 강의안의 구성, 사례의 적합성, 대상별 맞춤성, 법적 의무와 기관 내부 요구를 구분하는 실무 기준을 설명합니다.",
+      "path": "/guides/2026-12-27-education-e6605e18f403",
+      "published": "2026-12-27T00:50:26.436Z",
+      "modified": "2026-12-27T00:50:26.436Z",
+      "field": "강사선정·교육기획·강사섭외",
+      "organization": "대학교·교육기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=704453&mid=plc504",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://www.mogef.go.kr/io/ind/io_ind_s005d.do?bbtSn=222&mid=old919",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://shp.mogef.go.kr/shp/front/anony/intro/anonyIntroEduTarget.do?menuNo=81030000",
+          "title": "여성가족부 공식자료"
+        },
+        {
+          "url": "https://shp.mogef.go.kr/shp/anony/intro/anonyIntroEduTarget.do",
+          "title": "여성가족부 공식자료"
+        }
+      ],
+      "hash": "db917ac1622c140cbc8e3df0"
+    },
     {
       "id": "native-cdb71d4f951f",
       "title": "기타 조직 관리자 인권교육, 문화사업의 참여 기준은 어떻게 세우나",
