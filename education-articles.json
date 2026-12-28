@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-27T21:52:17.957Z",
+  "updated": "2026-12-28T21:52:58.235Z",
   "posts": [
+    {
+      "id": "native-355b8bab8406",
+      "title": "학교 관리자 청렴·부패방지교육, 예산 집행은 어떻게 판단하나",
+      "description": "학교 관리자가 예산·계약·후원금·선물을 처리할 때 확인할 이해충돌과 절차, 기록 기준을 구분해 설명합니다. 교육에서 다룰 실무 판단 기준을 제시합니다.",
+      "path": "/guides/2026-12-29-integrity-355b8bab8406",
+      "published": "2026-12-28T21:52:57.258Z",
+      "modified": "2026-12-28T21:52:57.258Z",
+      "field": "청렴·부패방지교육",
+      "organization": "학교·교직원",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032298463",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030971287",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsId=014082",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030971517",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "7df833abb6e8fc98d3d0e0e0"
+    },
     {
       "id": "native-b7a8c1b4523e",
       "title": "협회·단체 관리자 성희롱·성폭력·성매매 예방교육, 행사 뒤 판단 기준은",
