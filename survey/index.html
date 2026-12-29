@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>행위자 인식개선교육 만족도 조사 | 법정교육연구소</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B2A4A">
+  <link rel="icon" type="image/png" href="../images/logo-legal-education.png">
+  <style>
+    :root{
+      --white:#FFFFFF;
+      --ink:#111111;
+      --navy:#1B2A4A;
+      --line:#DADDE3;
+      --soft:#F4F5F7;
+      --muted:#555B66;
+      --ok:#176B3A;
+      --err:#B52D1E;
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+    body{margin:0;display:flex;flex-direction:column;min-height:100vh;background:var(--white);color:var(--ink);
+      font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+      font-size:17px;line-height:1.65;word-break:keep-all;overflow-x:hidden}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    button,input,select,textarea{font:inherit;color:inherit}
+
+    .topbar{background:var(--white);border-bottom:1px solid var(--line)}
+    .topbar-inner{width:min(720px,100% - 32px);margin:0 auto;padding:12px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .topbar img{width:auto;height:46px}
+    .topbar span{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.02em;text-align:right;line-height:1.35}
+
+    main{flex:1 0 auto;width:min(720px,100% - 32px);margin:0 auto;padding:30px 0 44px}
+
+    .head{padding-bottom:22px;border-bottom:2px solid var(--navy)}
+    .eyebrow{margin:0 0 8px;color:var(--navy);font-size:14px;font-weight:800;letter-spacing:.1em}
+    h1 .keep{white-space:nowrap}
+    h1{margin:0 0 12px;color:var(--ink);font-size:clamp(25px,7vw,34px);font-weight:800;line-height:1.3;letter-spacing:-.02em}
+    .lead{margin:0;color:var(--muted);font-size:15.5px;line-height:1.65}
+    .lead b{color:var(--ink);font-weight:700}
+
+    .notice{margin:18px 0 0;padding:14px 16px;background:var(--soft);border-left:4px solid var(--navy);font-size:14.5px;line-height:1.6;color:var(--ink)}
+    .notice b{font-weight:800}
+
+    .meta{display:grid;grid-template-columns:1fr;gap:14px;margin:22px 0 0;padding:0 0 22px;border-bottom:1px solid var(--line)}
+    .field label{display:block;margin-bottom:6px;font-size:14.5px;font-weight:800;color:var(--ink)}
+    .field label small{font-weight:600;color:var(--muted);font-size:13px}
+    .field select,.field input[type="date"]{width:100%;min-height:48px;padding:10px 12px;background:var(--white);
+      border:1.5px solid #BFC4CC;border-radius:8px;font-size:16px}
+    .field select:focus,.field input[type="date"]:focus{outline:3px solid rgba(27,42,74,.2);border-color:var(--navy)}
+
+    .part{margin:30px 0 0}
+    .part-title{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-size:19px;font-weight:800;letter-spacing:-.01em}
+    .part-title i{display:inline-grid;place-items:center;width:28px;height:28px;background:var(--navy);color:#fff;
+      border-radius:6px;font-style:normal;font-size:14px;font-weight:800;flex:0 0 auto}
+    .part-note{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.55}
+    .part-note b{color:var(--ink)}
+
+    .scale-key{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 4px;padding:10px 12px;background:var(--soft);
+      border-radius:8px;color:var(--ink);font-size:13px;line-height:1.5}
+    .scale-key span{white-space:nowrap}
+
+    .q{margin:0;padding:18px 0 16px;border:0;border-bottom:1px solid var(--line)}
+    .q legend{display:flex;gap:9px;width:100%;margin:0 0 10px;padding:0;font-size:16.5px;font-weight:700;line-height:1.5;color:var(--ink)}
+    .q legend .no{flex:0 0 auto;color:var(--navy);font-weight:800}
+    .q legend .req{flex:0 0 auto;margin-left:3px;color:#B52D1E;font-weight:800}
+    .q legend .hint{display:block;margin-top:3px;color:var(--muted);font-size:13.5px;font-weight:600}
+
+    .scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+    .opt{position:relative;display:block;cursor:pointer;-webkit-tap-highlight-color:transparent}
+    .opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+    .opt .pill{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+      min-height:64px;padding:7px 2px;background:var(--white);border:1.5px solid #C3C8D0;border-radius:8px;
+      text-align:center;font-size:11.5px;line-height:1.25;color:#333;transition:background .12s,border-color .12s,color .12s}
+    .opt .num{font-size:19px;font-weight:700;line-height:1;color:var(--navy)}
+    .opt input:checked + .pill{background:var(--navy);border-color:var(--navy);color:#fff}
+    .opt input:checked + .pill .num{color:#fff}
+    .opt input:focus-visible + .pill{outline:3px solid #E08A3C;outline-offset:2px}
+
+    .checks{display:grid;grid-template-columns:1fr;gap:8px}
+    .chk .pill{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;min-height:52px;
+      padding:10px 13px;font-size:15.5px;font-weight:600;text-align:left;color:var(--ink)}
+    .chk .box{flex:0 0 auto;display:grid;place-items:center;width:22px;height:22px;border:1.5px solid #9AA1AC;
+      border-radius:4px;background:#fff;font-size:15px;font-weight:800;line-height:1;color:transparent}
+    .chk input:checked + .pill{border-color:var(--navy);background:#EEF1F6}
+    .chk input:checked + .pill .box{background:var(--navy);border-color:var(--navy);color:#fff}
+    .chk input:focus-visible + .pill{outline:3px solid #E08A3C;outline-offset:2px}
+    .pick-count{margin:8px 0 0;color:var(--muted);font-size:13.5px;font-weight:700}
+    .pick-count.warn{color:var(--err)}
+
+    .short{width:100%;min-height:104px;padding:12px 13px;background:var(--white);border:1.5px solid #BFC4CC;
+      border-radius:8px;font-size:16px;line-height:1.6;resize:vertical}
+    .short:focus{outline:3px solid rgba(27,42,74,.2);border-color:var(--navy)}
+    .short::placeholder{color:#9AA0AA}
+
+    .submit-wrap{margin:28px 0 0}
+    .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;padding:12px 18px;
+      background:var(--navy);color:#fff;border:0;border-radius:10px;font-size:18px;font-weight:800;letter-spacing:.01em;cursor:pointer}
+    .btn:hover{background:#15223C}
+    .btn:disabled{opacity:.6;cursor:wait}
+    .btn:focus-visible{outline:3px solid #E08A3C;outline-offset:3px}
+    .status{min-height:1.4em;margin:12px 0 0;font-size:14.5px;font-weight:700;text-align:center}
+    .status.error{color:var(--err)}
+    .status.success{color:var(--ok)}
+
+    .done{display:none;margin:40px 0 0;padding:38px 20px;border:1.5px solid var(--navy);border-radius:12px;text-align:center}
+    .done.show{display:block}
+    .done .mark{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 18px;background:var(--navy);
+      color:#fff;border-radius:50%;font-size:32px;font-weight:800;line-height:1}
+    .done h2{margin:0 0 10px;font-size:22px;font-weight:800;line-height:1.45;letter-spacing:-.01em}
+    .done p{margin:0;color:var(--muted);font-size:15px;line-height:1.65}
+
+    footer{border-top:1px solid var(--line);padding:20px 0 34px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6}
+    footer a{color:var(--navy);font-weight:700;text-decoration:none}
+    footer .dot{padding:0 6px;color:#B3B8C0}
+
+    @media (min-width:560px){
+      .meta{grid-template-columns:1fr 1fr;gap:16px}
+      .scale{gap:7px}
+      .opt .pill{min-height:60px;font-size:13.5px;padding:8px 4px}
+      .opt .num{font-size:20px}
+      .checks{grid-template-columns:1fr 1fr}
+      .q legend{font-size:17px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *{transition:none!important}
+    }
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <img src="../images/logo-legal-education.png" alt="법정교육연구소" width="152" height="62">
+      <span>행위자 인식개선교육<br>만족도 조사</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <form id="survey-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="6facc944-240c-4e73-a657-65b967c4738d">
+      <input type="hidden" name="from_name" value="법정교육연구소 만족도 조사">
+      <input type="hidden" name="subject" value="[법정교육연구소 만족도 조사] 행위자 인식개선교육 응답">
+      <input class="botcheck" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
+
+      <div class="head">
+        <p class="eyebrow">만족도 조사</p>
+        <h1>행위자 인식개선교육 <span class="keep">만족도 조사</span></h1>
+        <p class="lead">교육을 마치고 느끼신 점을 <b>약 2분</b>으로 적어 주세요. 더 나은 교육을 준비하는 데 소중하게 활용하겠습니다.</p>
+        <p class="notice"><b>익명 보장 안내</b> — 이 조사는 교육 운영 개선을 위한 것으로, 성명·소속 등 개인을 알 수 있는 정보는 적지 않으셔도 됩니다. 응답 내용은 통계 목적으로만 활용됩니다.</p>
+      </div>
+
+      <div class="meta">
+        <div class="field">
+          <label for="education_type">교육 구분 <small>(선택 · 비워 두셔도 됩니다)</small></label>
+          <select id="education_type" name="education_type">
+            <option value="">선택해 주세요</option>
+            <option value="5시간">5시간</option>
+            <option value="10시간">10시간</option>
+            <option value="20시간">20시간</option>
+            <option value="기타">기타</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">교육 일자 <small>(선택)</small></label>
+          <input id="date" name="date" type="date">
+        </div>
+      </div>
+
+      <section class="part" aria-labelledby="part1-title">
+        <h2 class="part-title" id="part1-title"><i>Ⅰ</i>교육 운영 평가</h2>
+        <p class="part-note">1~7번 문항은 각각 <b>하나만</b> 선택해 주세요. <span class="req" style="color:#B52D1E">*</span> 표시는 필수 문항입니다.</p>
+        <div class="scale-key" aria-hidden="true">
+          <span>① 매우 그렇지 않다</span><span>② 그렇지 않다</span><span>③ 보통이다</span><span>④ 그렇다</span><span>⑤ 매우 그렇다</span>
+        </div>
+
+        <fieldset class="q">
+          <legend><span class="no">1.</span><span>교육의 목적과 진행 절차가 명확하게 안내되었다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q1" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q1" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q1" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q1" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q1" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">2.</span><span>법적 기준(성희롱·2차 피해 등)과 실제 사례를 이해하는 데 도움이 되었다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q2" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q2" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q2" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q2" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q2" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">3.</span><span>‘의도’가 아닌 ‘상대방이 느낀 영향’의 기준을 새롭게 인식하게 되었다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q3" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q3" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q3" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q3" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q3" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">4.</span><span>강사의 설명과 질의응답(대화 진행)이 존중감 있고 공정하게 이루어졌다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q4" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q4" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q4" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q4" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q4" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">5.</span><span>교육 중 다룬 자료·질문지·영상 등이 현장 이해에 적합하였다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q5" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q5" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q5" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q5" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q5" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">6.</span><span>직장 복귀 후 조심해야 할 행동과 거리 두기 기준이 구체적으로 정리되었다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q6" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q6" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q6" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q6" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q6" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">7.</span><span>전체적인 교육 시간 배분과 운영에 만족한다.<span class="req">*</span></span></legend>
+          <div class="scale">
+            <label class="opt"><input type="radio" name="q7" value="1" required><span class="pill"><span class="num">①</span><span>매우 그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q7" value="2"><span class="pill"><span class="num">②</span><span>그렇지 않다</span></span></label>
+            <label class="opt"><input type="radio" name="q7" value="3"><span class="pill"><span class="num">③</span><span>보통이다</span></span></label>
+            <label class="opt"><input type="radio" name="q7" value="4"><span class="pill"><span class="num">④</span><span>그렇다</span></span></label>
+            <label class="opt"><input type="radio" name="q7" value="5"><span class="pill"><span class="num">⑤</span><span>매우 그렇다</span></span></label>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="part" aria-labelledby="part2-title">
+        <h2 class="part-title" id="part2-title"><i>Ⅱ</i>핵심 선택</h2>
+
+        <fieldset class="q" id="q8-group">
+          <legend><span class="no">8.</span><span>이번 교육에서 가장 도움이 된 부분은 무엇입니까?<span class="hint">최대 2개까지 선택해 주세요. (선택)</span></span></legend>
+          <div class="checks">
+            <label class="opt chk"><input type="checkbox" name="q8" value="법적 기준·판례 이해"><span class="pill"><span class="box">✓</span><span>법적 기준·판례 이해</span></span></label>
+            <label class="opt chk"><input type="checkbox" name="q8" value="OX·성인지 감수성 진단"><span class="pill"><span class="box">✓</span><span>OX·성인지 감수성 진단</span></span></label>
+            <label class="opt chk"><input type="checkbox" name="q8" value="『신고가 들어온 날』 질문·사례"><span class="pill"><span class="box">✓</span><span>『신고가 들어온 날』 질문·사례</span></span></label>
+            <label class="opt chk"><input type="checkbox" name="q8" value="2차 피해 예방·분리조치 이해"><span class="pill"><span class="box">✓</span><span>2차 피해 예방·분리조치 이해</span></span></label>
+            <label class="opt chk"><input type="checkbox" name="q8" value="비폭력대화(NVC)·소통 실습"><span class="pill"><span class="box">✓</span><span>비폭력대화(NVC)·소통 실습</span></span></label>
+            <label class="opt chk"><input type="checkbox" name="q8" value="강사와의 1:1 성찰 대화"><span class="pill"><span class="box">✓</span><span>강사와의 1:1 성찰 대화</span></span></label>
+          </div>
+          <p class="pick-count" id="q8-count" aria-live="polite">0 / 2 선택됨</p>
+        </fieldset>
+      </section>
+
+      <section class="part" aria-labelledby="part3-title">
+        <h2 class="part-title" id="part3-title"><i>Ⅲ</i>자유 의견</h2>
+
+        <fieldset class="q">
+          <legend><span class="no">9.</span><span>이번 교육을 통해 가장 크게 달라진 생각이나 다짐 한 가지를 적어 주세요.<span class="hint">2~3줄 정도 편안하게 적어 주세요. (선택)</span></span></legend>
+          <textarea class="short" id="q9" name="q9" rows="3" maxlength="1000" placeholder="예: 상대방이 느끼는 영향을 먼저 생각하게 되었다."></textarea>
+        </fieldset>
+
+        <fieldset class="q">
+          <legend><span class="no">10.</span><span>교육 내용·운영에서 아쉬웠던 점이나 추가 의견이 있으면 자유롭게 적어 주세요.<span class="hint">2~3줄 정도 편안하게 적어 주세요. (선택)</span></span></legend>
+          <textarea class="short" id="q10" name="q10" rows="3" maxlength="1000" placeholder="더 좋은 교육을 위한 의견을 들려주세요."></textarea>
+        </fieldset>
+      </section>
+
+      <div class="submit-wrap">
+        <button id="survey-submit" class="btn" type="submit">만족도 조사 제출하기</button>
+        <p class="status" id="survey-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <section class="done" id="survey-done" aria-live="polite" hidden>
+      <div class="mark" aria-hidden="true">✓</div>
+      <h2>소중한 의견이 정상 접수되었습니다. 감사합니다.</h2>
+      <p>남겨 주신 의견은 더 나은 교육을 준비하는 데 소중히 활용하겠습니다.<br>이 창을 닫으셔도 됩니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>법정교육연구소<span class="dot">·</span><a href="https://edu365.kr/">edu365.kr</a></div>
+  </footer>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+    var WEB3FORMS_ACCESS_KEY = '6facc944-240c-4e73-a657-65b967c4738d';
+    var FROM_NAME = '법정교육연구소 만족도 조사';
+    var SUBJECT = '[법정교육연구소 만족도 조사] 행위자 인식개선교육 응답';
+
+    var form = document.getElementById('survey-form');
+    var statusEl = document.getElementById('survey-status');
+    var submitBtn = document.getElementById('survey-submit');
+    var doneEl = document.getElementById('survey-done');
+    if (!form || !statusEl || !submitBtn || !doneEl) return;
+
+    var SCALE = {
+      '1': '① 매우 그렇지 않다',
+      '2': '② 그렇지 않다',
+      '3': '③ 보통이다',
+      '4': '④ 그렇다',
+      '5': '⑤ 매우 그렇다'
+    };
+
+    var SCALE_QUESTIONS = [
+      ['q1', 'Q1. 교육의 목적과 진행 절차가 명확하게 안내되었다.'],
+      ['q2', 'Q2. 법적 기준(성희롱·2차 피해 등)과 실제 사례를 이해하는 데 도움이 되었다.'],
+      ['q3', 'Q3. ‘의도’가 아닌 ‘상대방이 느낀 영향’의 기준을 새롭게 인식하게 되었다.'],
+      ['q4', 'Q4. 강사의 설명과 질의응답(대화 진행)이 존중감 있고 공정하게 이루어졌다.'],
+      ['q5', 'Q5. 교육 중 다룬 자료·질문지·영상 등이 현장 이해에 적합하였다.'],
+      ['q6', 'Q6. 직장 복귀 후 조심해야 할 행동과 거리 두기 기준이 구체적으로 정리되었다.'],
+      ['q7', 'Q7. 전체적인 교육 시간 배분과 운영에 만족한다.']
+    ];
+
+    /* Q8 — 최대 2개 선택 제한 */
+    var q8Boxes = Array.prototype.slice.call(form.querySelectorAll('input[name="q8"]'));
+    var q8Count = document.getElementById('q8-count');
+    var updateQ8 = function (justChanged) {
+      var checked = q8Boxes.filter(function (box) { return box.checked; });
+      if (checked.length > 2) {
+        if (justChanged) justChanged.checked = false;
+        checked = q8Boxes.filter(function (box) { return box.checked; });
+      }
+      if (q8Count) {
+        q8Count.textContent = checked.length + ' / 2 선택됨' +
+          (checked.length > 2 ? ' — 최대 2개까지 선택할 수 있습니다.' : '');
+        q8Count.className = 'pick-count' + (checked.length > 2 ? ' warn' : '');
+      }
+    };
+    q8Boxes.forEach(function (box) {
+      box.addEventListener('change', function () {
+        if (box.checked && q8Boxes.filter(function (b) { return b.checked; }).length > 2) {
+          box.checked = false;
+          if (q8Count) {
+            q8Count.textContent = '최대 2개까지 선택할 수 있습니다. (2 / 2 선택됨)';
+            q8Count.className = 'pick-count warn';
+          }
+          window.setTimeout(function () { updateQ8(null); }, 1600);
+          return;
+        }
+        updateQ8(null);
+      });
+    });
+
+    var labelOf = function (v) {
+      v = String(v || '').trim();
+      return v ? v : '선택 없음';
+    };
+
+    var buildMessage = function (formData) {
+      var lines = [];
+      var type = labelOf(formData.get('education_type'));
+      var date = labelOf(formData.get('date'));
+      lines.push('■ 행위자 인식개선교육 만족도 조사 응답');
+      lines.push('');
+      lines.push('[교육 정보]');
+      lines.push('- 교육 구분: ' + (type === '선택 없음' ? '미기재' : type));
+      lines.push('- 교육 일자: ' + (date === '선택 없음' ? '미기재' : date));
+      lines.push('');
+      lines.push('[Ⅰ. 교육 운영 평가 — 5점 척도]');
+      SCALE_QUESTIONS.forEach(function (item) {
+        var name = item[0];
+        var value = String(formData.get(name) || '').trim();
+        lines.push(item[1]);
+        lines.push('  → ' + (SCALE[value] ? SCALE[value] + ' (' + value + '점)' : '응답 없음'));
+      });
+      lines.push('');
+      lines.push('[Ⅱ. 핵심 선택]');
+      lines.push('Q8. 이번 교육에서 가장 도움이 된 부분은 무엇입니까? (최대 2개 선택)');
+      var picks = formData.getAll('q8').map(function (v) { return String(v).trim(); }).filter(Boolean);
+      lines.push('  → ' + (picks.length ? picks.join(', ') : '선택 없음'));
+      lines.push('');
+      lines.push('[Ⅲ. 자유 의견]');
+      lines.push('Q9. 이번 교육을 통해 가장 크게 달라진 생각이나 다짐 한 가지');
+      lines.push('  → ' + (String(formData.get('q9') || '').trim() || '응답 없음'));
+      lines.push('');
+      lines.push('Q10. 교육 내용·운영에서 아쉬웠던 점이나 추가 의견');
+      lines.push('  → ' + (String(formData.get('q10') || '').trim() || '응답 없음'));
+      lines.push('');
+      lines.push('※ 본 응답에는 성명·소속 등 개인 식별 정보가 포함되지 않습니다.');
+      return lines.join('\n');
+    };
+
+    var isSubmitting = false;
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (isSubmitting) return;
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        statusEl.textContent = '1~7번 문항을 모두 선택해 주세요.';
+        statusEl.className = 'status error';
+        var firstMissing = form.querySelector('input[name^="q"]:invalid');
+        if (firstMissing && typeof firstMissing.focus === 'function') {
+          firstMissing.focus({ preventScroll: false });
+        }
+        return;
+      }
+
+      var formData = new FormData(form);
+      var accessKey = String(formData.get('access_key') || '').trim();
+      var botcheck = formData.get('botcheck');
+
+      var data = new FormData();
+      data.set('access_key', accessKey || WEB3FORMS_ACCESS_KEY);
+      data.set('from_name', FROM_NAME);
+      data.set('subject', SUBJECT);
+      data.set('message', buildMessage(formData));
+      if (botcheck) data.set('botcheck', String(botcheck));
+
+      isSubmitting = true;
+      submitBtn.disabled = true;
+      submitBtn.textContent = '전송 중...';
+      statusEl.textContent = '';
+      statusEl.className = 'status';
+
+      fetch(WEB3FORMS_ENDPOINT, {
+        method: 'POST',
+        body: data,
+        headers: { Accept: 'application/json' }
+      }).then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (result) {
+          if (!response.ok || result.success !== true) {
+            throw new Error(result.message || '전송 실패');
+          }
+          return result;
+        });
+      }).then(function () {
+        form.hidden = true;
+        doneEl.hidden = false;
+        doneEl.classList.add('show');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }).catch(function (error) {
+        console.error('만족도 조사 전송 오류:', error);
+        isSubmitting = false;
+        submitBtn.disabled = false;
+        submitBtn.textContent = '만족도 조사 제출하기';
+        statusEl.textContent = '전송 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.';
+        statusEl.className = 'status error';
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
