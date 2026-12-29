@@ -140,3 +140,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .book-upcoming .buy-btn:hover{background:var(--orange);border-color:var(--orange);color:#fff}
 .book-upcoming .buy-btn:hover i{color:#fff}
 @media(max-width:700px){.book-grid .buy-links{gap:6px;padding-top:14px}.buy-btn{flex:1 1 0;padding:8px 6px;font-size:13px;gap:5px}}
+@media(min-width:701px) and (max-width:820px){.stats span{font-size:13px}}
