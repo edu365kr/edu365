@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-28T21:52:58.235Z",
+  "updated": "2026-12-29T21:52:27.995Z",
   "posts": [
+    {
+      "id": "native-517da0776812",
+      "title": "지방자치단체 관리자 자살예방교육, 상담 요청은 어떻게 연결하나",
+      "description": "관리자가 직원의 자살 위험 신호를 발견했을 때 사용할 말과 확인 범위, 긴급성 판단, 전문기관 연계 및 사후 기록 기준을 실무 중심으로 설명합니다.",
+      "path": "/guides/2026-12-30-suicide-prevention-517da0776812",
+      "published": "2026-12-29T21:52:27.469Z",
+      "modified": "2026-12-29T21:52:27.469Z",
+      "field": "자살예방·생명존중교육",
+      "organization": "지방자치단체",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=011365",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=291325&viewCls=lsRvsDocInfoR",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do%3FlsiSeq%3D281939%26viewCls%3DlsRvsDocInfoR",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EB%B0%8F%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%EC%A1%B0%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C10%EC%A1%B0%EC%9D%982",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "a5e2d8d12888cfc8c6e7e0ff"
+    },
     {
       "id": "native-355b8bab8406",
       "title": "학교 관리자 청렴·부패방지교육, 예산 집행은 어떻게 판단하나",
