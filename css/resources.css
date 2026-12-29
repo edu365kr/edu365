@@ -40,6 +40,7 @@
 .video-card{display:flex;flex-direction:column;padding:24px 24px 22px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);box-shadow:0 10px 28px rgba(8,39,70,.06)}
 .video-card.is-reco{border-top-color:var(--orange)}
 .video-card.is-embed{border-top-color:var(--blue)}
+.video-card.is-embed.is-reco{border-top-color:var(--orange)}
 .video-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
 .video-badge{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;background:var(--navy);color:#fff;border-radius:3px;font-size:13.5px;font-weight:800;letter-spacing:.01em}
 .video-time{display:inline-flex;align-items:center;min-height:30px;padding:0 11px;background:var(--pale);border:1px solid var(--line);border-radius:30px;color:var(--navy);font-size:13.5px;font-weight:800}
