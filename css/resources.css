@@ -1,0 +1,130 @@
+/* ── edu365 자발적 학습 자료실 (/resources/) (2026-12-29) ──
+   색·글꼴·버튼은 css/style.css 의 토큰을 그대로 씁니다. */
+
+.page-hero.res-hero h1 em{color:#ffb37d;font-style:normal}
+.page-hero.res-hero .lede b{color:#fff}
+
+/* ── 학습 가이드 ── */
+.res-guide{padding:62px 0 68px;background:var(--pale);border-bottom:1px solid var(--line)}
+.res-guide-head{max-width:840px;margin:0 0 32px}
+.res-guide-head h2{margin:0 0 14px;color:var(--navy);font-size:clamp(28px,3.2vw,40px)}
+.res-guide-lede{margin:0;color:#33475b;font-size:17.5px;line-height:1.78}
+.res-guide-lede b{color:var(--navy)}
+.res-guide-grid{display:grid;grid-template-columns:1.28fr .72fr;gap:22px;align-items:start}
+.res-steps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0;padding:0;list-style:none}
+.res-steps li{display:flex;gap:14px;padding:20px 20px 18px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy)}
+.res-steps .n{flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:900}
+.res-steps b{display:block;margin-bottom:6px;color:var(--navy);font-size:17.5px;letter-spacing:-.02em}
+.res-steps p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.65}
+
+.res-order{padding:26px 26px 24px;background:var(--deep);border-top:5px solid var(--orange);color:#fff}
+.res-order-label{margin:0 0 8px;color:#ffad73;font-size:13px;font-weight:900;letter-spacing:.1em}
+.res-order h3{margin:0 0 18px;color:#fff;font-size:22px;line-height:1.35}
+.res-order-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.res-order-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;background:rgba(255,255,255,.08);border-left:3px solid var(--orange)}
+.res-order-list li.more{border-left-color:#7792aa;background:rgba(255,255,255,.04)}
+.res-order-list .no{flex:0 0 auto;color:#ffad73;font-size:20px;font-weight:900;line-height:1.3}
+.res-order-list b{display:block;font-size:16.5px;line-height:1.4}
+.res-order-list .desc{display:block;margin-top:2px;color:#c9d7e4;font-size:13.5px;line-height:1.5}
+
+/* ── 영상 섹션 ── */
+.res-section{padding:82px 0}
+.res-section.pale{background:var(--pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.res-section .section-head{margin-bottom:34px}
+.res-section .section-head>p{max-width:560px}
+.res-note{max-width:980px;margin:24px auto 0;padding:16px 20px;background:var(--pale);border-left:4px solid var(--orange);color:#33475b;font-size:15px;line-height:1.75}
+.res-section.pale .res-note{background:#fff}
+.res-note b{color:var(--navy)}
+
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.video-card{display:flex;flex-direction:column;padding:24px 24px 22px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);box-shadow:0 10px 28px rgba(8,39,70,.06)}
+.video-card.is-reco{border-top-color:var(--orange)}
+.video-card.is-embed{border-top-color:var(--blue)}
+.video-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.video-badge{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;background:var(--navy);color:#fff;border-radius:3px;font-size:13.5px;font-weight:800;letter-spacing:.01em}
+.video-time{display:inline-flex;align-items:center;min-height:30px;padding:0 11px;background:var(--pale);border:1px solid var(--line);border-radius:30px;color:var(--navy);font-size:13.5px;font-weight:800}
+.video-chip{margin-left:auto;display:inline-flex;align-items:center;min-height:30px;padding:0 11px;background:var(--orange);color:#fff;border-radius:3px;font-size:13px;font-weight:800}
+.video-chip.soft{background:#eef3f8;border:1px solid #cfe0ef;color:var(--blue)}
+
+/* 공식 페이지로 나가는 카드의 미리보기 판 */
+.video-thumb{position:relative;display:flex;flex-direction:column;align-items:flex-start;aspect-ratio:16/9;margin:0 0 18px;padding:18px 20px;overflow:hidden;background:linear-gradient(135deg,#123c66 0%,#0d3054 55%,#0a2746 100%);border:1px solid #0d3054;color:#fff;transition:transform .2s ease,box-shadow .2s ease}
+.video-thumb:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.video-thumb:before{content:"";position:absolute;right:-46px;top:-46px;width:200px;height:200px;border-radius:50%;background:rgba(232,121,36,.2)}
+.video-thumb:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(180deg,rgba(5,20,35,0),rgba(5,20,35,.55))}
+.video-thumb-in{position:relative;z-index:1;display:block;color:#ffad73;font-size:13px;font-weight:800;letter-spacing:.03em;line-height:1.4}
+.video-thumb-play{position:absolute;left:50%;top:50%;z-index:2;display:block;width:70px;height:50px;margin:-25px 0 0 -35px;background:#f00;border-radius:11px;box-shadow:0 12px 28px rgba(0,0,0,.42);transition:transform .2s ease,background .2s ease}
+.video-thumb-play:before{content:"";position:absolute;left:50%;top:50%;width:0;height:0;margin:-9px 0 0 -6px;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff}
+.video-thumb:hover .video-thumb-play{transform:scale(1.06);background:#e00000}
+.video-thumb-title{position:relative;z-index:1;display:block;margin-top:auto;font-size:19px;font-weight:800;line-height:1.35;letter-spacing:-.02em}
+.video-thumb-note{position:relative;z-index:1;display:block;margin-top:4px;color:#c9d7e4;font-size:13.5px;font-weight:700;line-height:1.45}
+
+/* 공식 유튜브 임베드 (16:9, youtube-nocookie) */
+.video-embed{position:relative;width:100%;aspect-ratio:16/9;margin:0 0 18px;background:#000;border:1px solid #0d3054}
+.video-embed iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+
+.video-card h3{margin:0 0 8px;color:var(--ink);font-size:21px;line-height:1.38;letter-spacing:-.025em}
+.video-point{margin:0 0 18px;color:#33475b;font-size:16px;line-height:1.7}
+.video-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.video-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;background:var(--orange);border:2px solid var(--orange);border-radius:5px;color:#fff;font-size:15.5px;font-weight:800;transition:.2s}
+.video-btn:hover{background:#c44f08;border-color:#c44f08;transform:translateY(-1px)}
+.video-btn span[aria-hidden]{font-size:15px}
+.video-src{color:var(--muted);font-size:13px;font-weight:700;line-height:1.5}
+
+/* ── 자체 채널 ── */
+.res-own{padding:62px 0;background:var(--deep);color:#fff}
+.res-own-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 32px}
+.res-own .label{color:#ffad73}
+.res-own h2{margin:0 0 10px;color:#fff;font-size:clamp(26px,3vw,36px)}
+.res-own p{margin:0;max-width:720px;color:#c9d7e4;font-size:16.5px;line-height:1.7}
+.res-own .btn-ch{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 26px;background:#fff;border:2px solid #fff;border-radius:5px;color:var(--navy);font-size:16px;font-weight:800;transition:.2s}
+.res-own .btn-ch:hover{background:transparent;color:#fff;transform:translateY(-1px)}
+
+/* ── 저작권·출처 안내 ── */
+.res-legal{padding:76px 0 80px;background:#fff}
+.res-legal-box{max-width:980px;margin:0 auto;padding:34px 34px 28px;background:var(--pale);border:1px solid var(--line);border-left:6px solid var(--navy)}
+.res-legal-box h2{margin:0 0 14px;color:var(--navy);font-size:24px}
+.res-legal-lead{margin:0 0 16px;color:var(--ink);font-size:17px;font-weight:700;line-height:1.78}
+.res-legal-box ul{margin:0 0 18px;padding-left:20px;color:#33475b;font-size:15.5px;line-height:1.8}
+.res-legal-box li{margin:0 0 6px}
+.res-legal-sign{margin:0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px;line-height:1.8}
+.res-legal-sign b{color:var(--navy)}
+.res-legal-sign a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* ── 반응형 ── */
+@media(max-width:1000px){
+  .res-guide{padding:52px 0 56px}
+  .res-guide-grid{grid-template-columns:1fr}
+  .res-section{padding:64px 0}
+}
+@media(max-width:760px){
+  .res-guide{padding:44px 0 48px}
+  .res-guide-head{margin-bottom:24px}
+  .res-guide-lede{font-size:16.5px}
+  .res-steps{grid-template-columns:1fr}
+  .res-steps li{padding:17px 16px}
+  .res-order{padding:22px 18px}
+  .res-order h3{font-size:20px}
+  .res-section{padding:52px 0}
+  .res-section .section-head{margin-bottom:26px}
+  .video-grid{grid-template-columns:1fr;gap:16px}
+  .video-card{padding:20px 18px 18px}
+  .video-card h3{font-size:19px}
+  .video-point{font-size:15.5px}
+  .video-thumb{padding:14px 16px}
+  .video-thumb-title{font-size:17px}
+  .video-thumb-in{font-size:12px}
+  .video-thumb-play{width:58px;height:42px;margin:-21px 0 0 -29px;border-radius:9px}
+  .video-thumb-play:before{margin:-8px 0 0 -5px;border-width:8px 0 8px 14px}
+  .video-actions{flex-direction:column;align-items:stretch}
+  .video-btn{width:100%}
+  .video-src{text-align:center}
+  .res-note{margin-top:18px;padding:14px 16px;font-size:14.5px}
+  .res-own{padding:48px 0}
+  .res-own .btn-ch{width:100%}
+  .res-legal{padding:48px 0 56px}
+  .res-legal-box{padding:26px 20px 22px}
+  .res-legal-box h2{font-size:21px}
+  .res-legal-lead{font-size:16px}
+  .res-legal-box ul{font-size:14.5px}
+  .res-legal-sign{font-size:13.5px}
+}

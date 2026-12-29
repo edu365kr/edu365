@@ -78,6 +78,8 @@
 .fair-note{max-width:880px;margin:26px auto 0;padding:18px 22px;background:var(--pale);border-left:4px solid var(--orange);color:#33475b;font-size:15px;line-height:1.75}
 .fair-pale .fair-note{background:#fff}
 .fair-note b{color:var(--navy)}
+.fair-note a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.fair-note a:hover{color:#c44f08}
 
 /* ── FAQ ── */
 .fair-faq{display:grid;gap:12px;max-width:880px;margin:0 auto}
