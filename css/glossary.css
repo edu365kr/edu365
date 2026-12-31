@@ -1,0 +1,84 @@
+/* ── edu365.kr/glossary/ 법정교육연구소 성평등·성인지 용어사전 (2027-01-01) ── */
+
+.gloss-hero h1 em{color:#ffb37d;font-style:normal}
+.gloss-hero .lede b{color:#fff}
+.gloss-hero .hero-facts{line-height:1.6}
+
+/* ── 검색·필터 도구 ── */
+.gloss-tools{position:sticky;top:82px;z-index:40;padding:14px 0 12px;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.gloss-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin:0 0 10px}
+.gloss-search .in{position:relative}
+.gloss-search input[type="search"]{width:100%;height:52px;margin:0;padding:0 46px 0 18px;border:2px solid var(--navy);border-radius:5px;color:var(--ink);font-size:16.5px;font-weight:700;background:#fff}
+.gloss-search input[type="search"]::placeholder{color:#8497a8;font-weight:600}
+.gloss-search .clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:var(--pale);color:var(--navy);font-size:16px;line-height:1;cursor:pointer}
+.gloss-search .count{margin:0;color:var(--navy);font-size:14.5px;font-weight:800;white-space:nowrap}
+.gloss-search .count b{color:var(--orange);font-size:18px}
+.gloss-cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.gloss-cats button{flex:0 0 auto;min-height:42px;padding:0 16px;background:var(--pale);border:1px solid var(--line);border-radius:30px;color:var(--navy);font-size:14.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.gloss-cats button:hover{border-color:var(--blue)}
+.gloss-cats button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.gloss-body{padding:44px 0 80px;background:var(--pale)}
+.gloss-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.term{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);padding:22px 24px 20px}
+.term[data-cat="law"]{border-top-color:var(--blue)}
+.term[data-cat="proc"]{border-top-color:#8a6a24}
+.term[data-cat="edu"]{border-top-color:#2f7d4f}
+.term[hidden]{display:none}
+.term-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px}
+.term-head h3{margin:0;color:var(--navy);font-size:22px;line-height:1.3;letter-spacing:-.03em}
+.cat{display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border-radius:3px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:.01em}
+.cat.law{background:var(--blue)}
+.cat.proc{background:#8a6a24}
+.cat.edu{background:#2f7d4f}
+.cat.life{background:var(--orange)}
+.term .lbl{display:block;margin:0 0 3px;color:var(--orange);font-size:12px;font-weight:900;letter-spacing:.06em}
+.term p{margin:0 0 12px;color:#2b3b4b;font-size:15px;line-height:1.72}
+.t-def{font-size:15.5px !important;color:#22313f !important}
+.t-def b{color:var(--navy)}
+.term .t-law{padding:11px 14px;background:var(--pale);border-left:3px solid var(--blue);color:#33475b;font-size:14px;line-height:1.68}
+.term .t-law b{color:var(--navy)}
+.term .t-law a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.term .t-law a:hover{color:#c44f08}
+.term .t-mis{padding:11px 14px;background:#fff8f2;border-left:3px solid var(--orange);color:#33475b;font-size:14px;line-height:1.68}
+.term .t-mis b{color:#c44f08}
+.term .t-book{margin:0 !important;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted) !important;font-size:13px;line-height:1.6}
+.term .t-book b{color:var(--navy)}
+.term .src{margin:0;color:var(--muted);font-size:12.5px;line-height:1.55}
+
+.honor{width:100%;margin:2px 0 12px;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.honor th,.honor td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.honor th{background:var(--pale);color:var(--navy);white-space:nowrap;font-weight:800}
+.honor td{color:#33475b}
+
+/* 생활 표현 바꾸기 */
+.phrase{border-top-color:var(--orange)}
+.phrase .swap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;margin:0 0 12px;padding:12px 14px;background:#fff8f2;border:1px solid #f6d8bf}
+.phrase .before{color:#7a8793;font-size:16px;font-weight:800;text-decoration:line-through;text-decoration-color:#c44f08;text-decoration-thickness:2px;line-height:1.45}
+.phrase .arrow{color:var(--orange);font-size:20px;font-weight:900}
+.phrase .after{color:var(--navy);font-size:18px;font-weight:900;letter-spacing:-.02em;line-height:1.4}
+.phrase .why{font-size:15px !important}
+.phrase .src a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+.empty{padding:46px 24px;background:#fff;border:1px solid var(--line);text-align:center;color:#33475b;font-size:16px}
+.empty b{color:var(--navy)}
+.empty button{margin-top:14px;min-height:44px;padding:0 18px;background:var(--navy);border:0;border-radius:5px;color:#fff;font-weight:800;cursor:pointer}
+.gloss-note{margin:26px 0 0;padding:18px 22px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);color:#33475b;font-size:14.5px;line-height:1.72}
+.gloss-note b{color:var(--navy)}
+.gloss-cross{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.gloss-cross a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;background:var(--navy);border-radius:5px;color:#fff;font-size:15px;font-weight:800}
+.gloss-cross a.alt{background:#fff;border:1px solid var(--line);color:var(--navy)}
+.gloss-cross a:hover{transform:translateY(-1px)}
+
+@media(max-width:1000px){
+  .gloss-grid{grid-template-columns:minmax(0,1fr)}
+  .gloss-tools{top:74px}
+}
+@media(max-width:640px){
+  .gloss-search{grid-template-columns:minmax(0,1fr)}
+  .gloss-search .count{order:-1}
+  .term{padding:18px 16px 16px}
+  .term-head h3{font-size:20px}
+  .phrase .swap{grid-template-columns:minmax(0,1fr);gap:2px}
+  .phrase .arrow{transform:rotate(90deg);width:max-content}
+}
