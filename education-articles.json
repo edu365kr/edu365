@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-31T00:35:51.858Z",
+  "updated": "2026-12-31T21:52:17.683Z",
   "posts": [
+    {
+      "id": "native-33a1dcf9ff22",
+      "title": "공공기관 중간관리자 인권교육, 민원 현장의 권리 충돌은 어떻게 판단하나",
+      "description": "공공기관 중간관리자가 민원 현장에서 시민의 권리와 직원의 안전을 함께 지키는 판단 기준, 대응 절차, 기록과 사후 점검 방법을 살펴봅니다.",
+      "path": "/guides/2027-01-01-human-rights-33a1dcf9ff22",
+      "published": "2026-12-31T21:52:17.131Z",
+      "modified": "2026-12-31T21:52:17.131Z",
+      "field": "인권교육",
+      "organization": "공공기관·공기업",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031679109",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286421",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1035192483",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033349499",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "5916950c924d58c0e1697c32"
+    },
     {
       "id": "native-f662be7ca20e",
       "title": "국가기관 관리자 장애인식개선교육, 회의 접근성은 어떻게 점검하나",
