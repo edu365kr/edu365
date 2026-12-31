@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-29T21:52:27.995Z",
+  "updated": "2026-12-31T00:35:51.858Z",
   "posts": [
+    {
+      "id": "native-f662be7ca20e",
+      "title": "국가기관 관리자 장애인식개선교육, 회의 접근성은 어떻게 점검하나",
+      "description": "국가기관 관리자가 회의와 업무자료에서 장애인의 참여를 막는 요소를 찾고, 합리적 편의와 기관 내규를 구분해 조치·기록하는 실무 기준을 설명합니다.",
+      "path": "/guides/2026-12-31-disability-awareness-f662be7ca20e",
+      "published": "2026-12-31T00:35:51.011Z",
+      "modified": "2026-12-31T00:35:51.011Z",
+      "field": "장애인식개선교육",
+      "organization": "국가기관",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030492529",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=010420",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031811685",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%B0%A8%EB%B3%84%EA%B8%88%EC%A7%80%20%EB%B0%8F%20%EA%B6%8C%EB%A6%AC%EA%B5%AC%EC%A0%9C%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C24%EC%A1%B0%EC%9D%982",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "f84cf889276e71955fb699f6"
+    },
     {
       "id": "native-517da0776812",
       "title": "지방자치단체 관리자 자살예방교육, 상담 요청은 어떻게 연결하나",
