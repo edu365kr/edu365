@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "site": "https://edu365.kr",
-  "updated": "2026-12-31T21:52:17.683Z",
+  "updated": "2027-01-01T21:51:50.554Z",
   "posts": [
+    {
+      "id": "native-ae82533a57b4",
+      "title": "기업 개인정보보호교육, 파일 공유 전 무엇을 확인해야 하나",
+      "description": "전체 직원이 업무 중 개인정보를 다룰 때 확인할 목적·범위·접근권한·공유 대상과 유출 의심 시 보고 절차를 실제 파일 전송 상황에 맞춰 설명합니다.",
+      "path": "/guides/2027-01-02-privacy-ae82533a57b4",
+      "published": "2027-01-01T21:51:49.879Z",
+      "modified": "2027-01-01T21:51:49.879Z",
+      "field": "개인정보보호교육",
+      "organization": "기업·사업장",
+      "sourceUrls": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1033215777",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260820&lsiSeq=283503&urlMode=lsInfoP",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C40%EC%A1%B0",
+          "title": "국가법령정보센터 공식자료"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=011468",
+          "title": "국가법령정보센터 공식자료"
+        }
+      ],
+      "hash": "9e1fab3c25207e786a715216"
+    },
     {
       "id": "native-33a1dcf9ff22",
       "title": "공공기관 중간관리자 인권교육, 민원 현장의 권리 충돌은 어떻게 판단하나",
